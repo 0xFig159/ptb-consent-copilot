@@ -1,0 +1,8 @@
+[package]
+name = "consent_copilot"
+edition = "2024"
+
+[dependencies]
+
+[addresses]
+consent_copilot = "0x0"

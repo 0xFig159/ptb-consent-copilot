@@ -1,0 +1,15 @@
+{
+  "name": "ptb-consent-copilot-workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --cwd app run dev",
+    "build": "bun --cwd app run build",
+    "install:app": "bun --cwd app install",
+    "install:all": "bun install:app",
+    "testnet:deploy": "bun scripts/deploy.ts",
+    "testnet:seed": "bun scripts/seed-demo.ts",
+    "compile:move": "sui move build --path contracts/consent_copilot",
+    "test:move": "sui move test --path contracts/consent_copilot"
+  }
+}
